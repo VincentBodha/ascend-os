@@ -1,0 +1,12 @@
+[
+ {"id": "k1", "who": "KAI", "text": "Who's supposed to teach me how to be a man?", "voice": "am_puck", "speed": 1.05},
+ {"id": "g1", "who": "GLITCH", "text": "Me.", "sub": "...Me.", "voice": "am_onyx", "speed": 0.82},
+ {"id": "m1", "who": "GURU", "text": "Real men never cry.", "voice": "am_fenrir", "speed": 0.95},
+ {"id": "m2", "who": "WOLF", "text": "Feelings? Buy my course.", "voice": "am_michael", "speed": 1.0},
+ {"id": "m3", "who": "FLEX", "text": "Grind!", "voice": "am_adam", "speed": 1.0},
+ {"id": "m4", "who": "PODCAST", "text": "Dominate!", "voice": "am_echo", "speed": 1.0},
+ {"id": "m5", "who": "THUMB", "text": "Subscribe!", "voice": "am_liam", "speed": 1.0},
+ {"id": "k2", "who": "KAI", "text": "I just wanted someone to listen!", "voice": "am_puck", "speed": 1.08},
+ {"id": "o1", "who": "OKAFOR", "text": "Sit down. I'm listening.", "voice": "bm_george", "speed": 0.86},
+ {"id": "g2", "who": "GLITCH", "text": "Ugh. Engagement dropping.", "sub": "...Ugh. Engagement dropping.", "voice": "am_onyx", "speed": 0.9}
+]
